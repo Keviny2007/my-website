@@ -10,33 +10,10 @@ export default function PublicationItem({ publication }: PublicationItemProps) {
     return (
       <span key={index}>
         {index > 0 && ", "}
-        {isMe ? <span style={{ textDecoration: "underline" }}>{author}</span> : author}
+        {isMe ? <span className="me">{author}</span> : author}
       </span>
     );
   });
-
-  const content = (
-    <div style={{ flex: 1 }}>
-      <div className="pub-links" style={{ marginBottom: "0.3em" }}>
-        {publication.links?.paper && (
-          <a href={publication.links.paper} target="_blank" rel="noopener noreferrer">[paper]</a>
-        )}
-        {publication.links?.code && (
-          <a href={publication.links.code} target="_blank" rel="noopener noreferrer">[code]</a>
-        )}
-        {publication.links?.project && (
-          <a href={publication.links.project} target="_blank" rel="noopener noreferrer">[project]</a>
-        )}
-      </div>
-      <p className="pub-title">{publication.title}</p>
-      <p className="pub-authors">{authorList}</p>
-      <div className="pub-meta">
-        {publication.venue && (
-          <strong>{publication.venue} {publication.year}</strong>
-        )}
-      </div>
-    </div>
-  );
 
   return (
     <div className="pub-item">
@@ -49,7 +26,26 @@ export default function PublicationItem({ publication }: PublicationItemProps) {
           />
         </div>
       )}
-      {content}
+      <div className="pub-body">
+        <p className="pub-title">{publication.title}</p>
+        <p className="pub-authors">{authorList}</p>
+        {publication.venue && (
+          <span className="pub-venue">{publication.venue} {publication.year}</span>
+        )}
+        {publication.links && (publication.links.paper || publication.links.code || publication.links.project) && (
+          <div className="pub-links">
+            {publication.links.paper && (
+              <a href={publication.links.paper} target="_blank" rel="noopener noreferrer">[paper]</a>
+            )}
+            {publication.links.code && (
+              <a href={publication.links.code} target="_blank" rel="noopener noreferrer">[code]</a>
+            )}
+            {publication.links.project && (
+              <a href={publication.links.project} target="_blank" rel="noopener noreferrer">[project]</a>
+            )}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

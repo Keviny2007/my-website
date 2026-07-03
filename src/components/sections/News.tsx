@@ -6,24 +6,20 @@ export default function News() {
 
   return (
     <Section id="news" title="News">
-      <div className="news-scroll">
-        <table className="news-table">
-          <tbody>
-            {news.map((item, index) => (
-              <tr key={index}>
-                <td>{item.date}</td>
-                <td>
-                  {item.link ? (
-                    <a href={item.link} target="_blank" rel="noopener noreferrer">{item.content}</a>
-                  ) : (
-                    item.content
-                  )}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <ul className="news-list">
+        {news.map((item, index) => (
+          <li key={index} className="news-row">
+            <span className="news-date">{item.date}</span>
+            <span className="news-body">
+              {item.link ? (
+                <a href={item.link} target="_blank" rel="noopener noreferrer">{item.content}</a>
+              ) : (
+                item.content
+              )}
+            </span>
+          </li>
+        ))}
+      </ul>
     </Section>
   );
 }

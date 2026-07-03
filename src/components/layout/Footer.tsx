@@ -1,12 +1,27 @@
+import { Github, Linkedin, Mail } from "lucide-react";
+import { profile } from "@/data/profile";
+
 export default function Footer() {
   return (
     <footer id="footer">
-      <ul className="footer-links">
-        <li>© Kevin Yang</li>
-        <li>Template Credit: <a href="https://xiuming.info/" target="_blank" rel="noopener noreferrer">Xiuming Zhang</a></li>
-        <li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
-        <li><a href="https://accessibility.mit.edu/" target="_blank" rel="noopener noreferrer">Accessibility</a></li>
-      </ul>
+      <div className="footer-inner">
+        <span className="footer-copy">© 2026 Kevin Yang</span>
+        <div className="footer-social">
+          {profile.links.github && (
+            <a href={profile.links.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <Github size={18} />
+            </a>
+          )}
+          {profile.links.linkedin && (
+            <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <Linkedin size={18} />
+            </a>
+          )}
+          <a href={`mailto:${profile.email}`} aria-label="Email">
+            <Mail size={18} />
+          </a>
+        </div>
+      </div>
     </footer>
   );
 }

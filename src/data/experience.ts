@@ -25,12 +25,12 @@ export const experiences: Experience[] = [
   //   logo: solidigmLogo,
   // },
   {
-    title: "Incoming Machine Learning Engineer Intern",
-    organization: "Solidigm",
+    title: "Machine Learning Engineer Intern",
+    organization: "Solidigm (SK Hynix)",
     location: "San Jose, California",
     period: "June 2026 – August 2026",
     description: [],
-    type: "research",
+    type: "work",
     logo: solidigmLogo,
   },
   {

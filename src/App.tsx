@@ -1,4 +1,5 @@
-import Sidebar from "./components/Sidebar";
+import Nav from "./components/Nav";
+import Hero from "./components/sections/Hero";
 import About from "./components/sections/Header";
 import News from "./components/sections/News";
 import Publications from "./components/sections/Publications";
@@ -8,17 +9,15 @@ import Footer from "./components/layout/Footer";
 export default function App() {
   return (
     <>
-      <Sidebar />
-      <div id="wrapper">
-        <div id="main">
-          <div id="banner" />
-          <About />
-          <News />
-          <Publications />
-          <Projects />
-          <Footer />
-        </div>
-      </div>
+      <Nav />
+      <main id="main">
+        <Hero />
+        <About />
+        <News />
+        <Publications />
+        <Projects />
+      </main>
+      <Footer />
     </>
   );
 }
