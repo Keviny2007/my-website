@@ -19,10 +19,10 @@ export const projects: Project[] = [
     tags: ["Agentic AI", "Gemini SDK"],
   },
   {
-    title: "Galaxy10-DECaLS: A MAE Study",
-    description: "Ablation studies for Masked Autoencoder (MAE) pretraining on astronomical image classification.",
-    link: "https://github.com/Keviny2007/galaxy10_decals-mae",
-    tags: ["PyTorch", "ViTs", "MAE"],
+    title: "RakuReach",
+    description: "An AI agent for networking outreach. It finds the right people, drafts emails in your voice, and handles follow-ups and scheduling, with nothing sent without your approval.",
+    link: "https://rakureach.net",
+    tags: ["Agentic AI", "Web App"],
   },
   {
     title: "competition stuff",

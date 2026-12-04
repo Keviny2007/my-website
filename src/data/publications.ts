@@ -1,11 +1,16 @@
 export type PublicationStatus = "published" | "preprint" | "under-review";
 
+export const publicationTopics = ["Robotics", "Other Topics"] as const;
+export type PublicationTopic = (typeof publicationTopics)[number];
+
 export interface Publication {
   title: string;
   authors: string[];
   venue?: string;
   year: number;
   status: PublicationStatus;
+  topic: PublicationTopic;
+  oral?: boolean;
   thumbnail?: string;
   links?: {
     paper?: string;
@@ -27,17 +32,10 @@ export const publications: Publication[] = [
     venue: "ICML Demo Workshop",
     year: 2026,
     status: "published",
+    topic: "Robotics",
+    oral: true,
     thumbnail: hiddenFailureThumbnail,
     links: { paper: "https://openreview.net/pdf?id=kS01rTyQ9s" },
-  },
-  {
-    title: "Less is More: On Data Redundancy in VLA Training",
-    authors: ["Kevin Yang*", "Tony Yang*"],
-    venue: "DATA-FM @ ICLR",
-    year: 2026,
-    status: "published",
-    thumbnail: tssThumbnail,
-    links: { paper: "https://openreview.net/pdf?id=bG8gPlSYvg" },
   },
   {
     title: "Temporal Reversal Asymmetry: A Physics-Inspired Metric For Evaluation World Models",
@@ -45,8 +43,19 @@ export const publications: Publication[] = [
     venue: "ICLR Workshop World Models",
     year: 2026,
     status: "published",
+    topic: "Robotics",
     thumbnail: traThumbnail,
     links: { paper: "https://openreview.net/attachment?id=WVaRlnc23g&name=pdf" },
+  },
+  {
+    title: "Less is More: On Data Redundancy in VLA Training",
+    authors: ["Kevin Yang*", "Tony Yang*"],
+    venue: "DATA-FM @ ICLR",
+    year: 2026,
+    status: "published",
+    topic: "Robotics",
+    thumbnail: tssThumbnail,
+    links: { paper: "https://openreview.net/pdf?id=bG8gPlSYvg" },
   },
   {
     title: "Towards Learning Representations of Policies in Two-Player Zero-Sum Imperfect-Information Games",
@@ -54,14 +63,9 @@ export const publications: Publication[] = [
     venue: "ICML NeXT-Game Workshop",
     year: 2026,
     status: "published",
+    topic: "Other Topics",
+    oral: true,
     thumbnail: taeThumbnail,
     links: { paper: "https://arxiv.org/abs/2607.01498" },
-  },
-  {
-    title: "Multi-Sensor Actigraphy: Improving Sleep-Wake Detection with a Multi-Limb Approach",
-    authors: ["Dylan Green", "Myan Nguyen", "Kevin Yang", "Marissa Gray", "Andrea Webb", "Jeff Huang"],
-    venue: "TBD",
-    year: 2026,
-    status: "preprint",
   },
 ];

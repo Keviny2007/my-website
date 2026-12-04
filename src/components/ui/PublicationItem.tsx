@@ -30,7 +30,10 @@ export default function PublicationItem({ publication }: PublicationItemProps) {
         <p className="pub-title">{publication.title}</p>
         <p className="pub-authors">{authorList}</p>
         {publication.venue && (
-          <span className="pub-venue">{publication.venue} {publication.year}</span>
+          <span className="pub-venue">
+            {publication.venue} {publication.year}
+            {publication.oral && <span className="pub-oral"> · Oral</span>}
+          </span>
         )}
         {publication.links && (publication.links.paper || publication.links.code || publication.links.project) && (
           <div className="pub-links">

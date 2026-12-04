@@ -271,6 +271,13 @@ strong { color: var(--ink); font-weight: 600; }
 .news-body { color: var(--text); }
 
 /* ─── Publications ──────────────────────────────────────── */
+.pub-group + .pub-group { margin-top: 2.5rem; }
+.pub-topic {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 1rem;
+}
 .pub-item {
   display: flex;
   gap: 1.25rem;
@@ -308,6 +315,7 @@ strong { color: var(--ink); font-weight: 600; }
   color: var(--muted);
   letter-spacing: 0.01em;
 }
+.pub-oral { color: var(--accent); font-weight: 600; }
 .pub-links { display: flex; gap: 0.7em; margin-top: 0.45em; }
 .pub-links a {
   font-family: var(--mono);
