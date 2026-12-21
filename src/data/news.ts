@@ -6,6 +6,11 @@ export interface NewsItem {
 
 export const news: NewsItem[] = [
   {
+    date: "2026-12",
+    content: "Paper on near-misses in VLM reward models accepted at ICLR 2027",
+    link: "https://arxiv.org/abs/2612.30279",
+  },
+  {
     date: "2026-06",
     content: "2 papers accepted for oral presentation at ICML NeXT-Game Workshop 2026 and ICML Demo Workshop 2026",
   },

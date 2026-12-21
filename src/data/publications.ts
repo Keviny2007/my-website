@@ -24,8 +24,23 @@ import traThumbnail from "@/assets/icons/portfolio_tra.png";
 import tssThumbnail from "@/assets/icons/tss.png";
 import taeThumbnail from "@/assets/icons/portfolio_tae.png"
 import hiddenFailureThumbnail from "@/assets/icons/hidden_failure.png";
+import nearMissThumbnail from "@/assets/icons/nearmiss.png";
 
 export const publications: Publication[] = [
+  {
+    title: "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+    authors: ["Kevin Yang", "Kanpat Vesessook", "Aaron Zhang"],
+    venue: "ICLR",
+    year: 2027,
+    status: "published",
+    topic: "Robotics",
+    thumbnail: nearMissThumbnail,
+    links: {
+      paper: "https://arxiv.org/abs/2612.30279",
+      code: "https://github.com/Keviny2007/nearmiss",
+      project: "https://nearmiss-eval.github.io/",
+    },
+  },
   {
     title: "Hidden Failure Modes in Latent World-Model Planning from Offline Data",
     authors: ["Kanpat Vesessook*", "Kevin Yang*"],
